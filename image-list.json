@@ -1,0 +1,56 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "生活事蹟｜1980 臺大醫學系畢業",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference_photo": "無",
+    "prompt_en": "Bright sunny illustration of a classic red-brick university medical school corridor with tall arched windows, warm golden morning light streaming in, a young Taiwanese female medical student in a white coat holding books walking forward with hope, vibrant multicolor gradient palette of teal, sunshine gold, coral orange and sky blue, cheerful optimistic mood, clean modern editorial illustration style, no text, no letters, no logos",
+    "note_zh": "1980 年從臺大醫學系畢業、走向兒童心智領域的意象插畫"
+  },
+  {
+    "id": "IMG-002",
+    "section": "生活事蹟｜1997 籌組早期療育發展評估中心",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference_photo": "無",
+    "prompt_en": "Warm bright illustration of a multidisciplinary early intervention assessment room: a female doctor, a physical therapist, a speech therapist and a smiling parent gathered around a happy toddler playing with colorful building blocks on a soft play mat, sunlight through windows, cheerful multicolor gradient palette of teal, sunshine gold, coral and sky blue, friendly hopeful mood, modern flat-shaded editorial illustration, no text, no letters, no logos",
+    "note_zh": "跨專業團隊（醫師、治療師、家長）一起評估幼兒發展的意象"
+  },
+  {
+    "id": "IMG-003",
+    "section": "生活事蹟｜2005–2014 守護早產兒與慢飛天使",
+    "type": "概念",
+    "ratio": "4:3",
+    "reference_photo": "無",
+    "prompt_en": "Tender bright illustration of a mother's hand gently holding the tiny hand of a premature baby, soft glowing sunrise light, small growth-chart milestone icons floating as abstract shapes (no numbers), vivid hopeful multicolor gradient of coral pink, sunshine gold, teal and sky blue, warm optimistic mood, modern editorial illustration, no text, no letters, no logos",
+    "note_zh": "早產兒定期追蹤、陪伴慢飛天使成長的意象"
+  },
+  {
+    "id": "IMG-004",
+    "section": "專長｜兒童發展評估與療育",
+    "type": "圖解背景",
+    "ratio": "16:9",
+    "reference_photo": "無",
+    "prompt_en": "Bright cheerful illustration of a young child stacking colorful rings and blocks while a kind female pediatric specialist observes and smiles, clipboard nearby, airy sunlit clinic play corner with plants, vibrant multicolor gradient of teal, sunshine gold, coral orange and sky blue, positive energetic mood, modern editorial illustration, no text, no letters, no logos",
+    "note_zh": "兒童發展評估的溫暖場景"
+  },
+  {
+    "id": "IMG-005",
+    "section": "專長｜過動症（ADHD）",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference_photo": "無",
+    "prompt_en": "Bright playful illustration of an energetic elementary school boy who finally focuses happily on completing a colorful jigsaw puzzle with an encouraging teacher beside him, dynamic motion lines turning into calm focus, vivid multicolor gradient of sunshine gold, coral orange, teal and sky blue, joyful optimistic mood, modern editorial illustration, no text, no letters, no logos",
+    "note_zh": "活潑好動的孩子在引導下專心完成拼圖"
+  },
+  {
+    "id": "IMG-006",
+    "section": "專長｜親子關係與親職諮商",
+    "type": "概念",
+    "ratio": "16:9",
+    "reference_photo": "無",
+    "prompt_en": "Warm sunny illustration of a mother and father reading a picture book together with their young child on a cozy sofa, everyone smiling, sunlight through the window, small heart-shaped light bokeh, vibrant multicolor gradient of coral pink, sunshine gold, teal and sky blue, loving positive mood, modern editorial illustration, no text, no letters, no logos",
+    "note_zh": "親子共讀、溫暖互動的意象"
+  }
+]
